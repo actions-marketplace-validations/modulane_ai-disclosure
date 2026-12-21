@@ -59,7 +59,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           # No cache in the job that can write to the repository: a poisoned
@@ -121,7 +121,7 @@ jobs:
     needs: release
     # A dry run creates no release to add notes to.
     if: ${{ !inputs.dry-run }}
-    uses: modulane/workflows/.github/workflows/release-notes.yml@410a423e4487e60eccb5863c5574cb2ae02669ce # v1.3.0
+    uses: modulane/workflows/.github/workflows/release-notes.yml@8b17e48923d74699458e6347798fce3685ca7774 # v1.3.1
     permissions:
       contents: write # edit the GitHub releases
       issues: read # list the issues a pull request closes
